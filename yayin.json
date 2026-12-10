@@ -1,0 +1,50 @@
+{
+ "size-ozel-daireler-torbali": {
+  "date": "2026-12-07T18:58:40.628Z",
+  "title": "Sizin için seçtiklerimiz · Torbalı",
+  "src": "eklenti",
+  "kisi": {
+   "name": "Test D.",
+   "role": "Profesyonel Gayrimenkul Danışmanı",
+   "phone": "0539 231 40 47"
+  },
+  "expired": true,
+  "expiredAt": "2026-12-10T20:31:59.470Z"
+ },
+ "size-ozel-daireler-torbali-2": {
+  "date": "2026-12-07T19:10:17.020Z",
+  "title": "Sizin için seçtiklerimiz · Torbalı",
+  "src": "eklenti",
+  "kisi": {
+   "name": "Test D.",
+   "role": "Profesyonel Gayrimenkul Danışmanı",
+   "phone": "0539 231 40 47"
+  },
+  "expired": true,
+  "expiredAt": "2026-12-10T20:31:57.701Z"
+ },
+ "size-ozel-daireler-torbali-3": {
+  "date": "2026-12-07T19:18:28.400Z",
+  "title": "Sizin için seçtiklerimiz · Torbalı",
+  "src": "eklenti",
+  "kisi": {
+   "name": "Test D.",
+   "role": "Profesyonel Gayrimenkul Danışmanı",
+   "phone": "0539 231 40 47"
+  },
+  "expired": true,
+  "expiredAt": "2026-12-10T20:31:58.375Z"
+ },
+ "size-ozel-daireler-torbali-4": {
+  "date": "2026-12-07T19:24:04.613Z",
+  "title": "Sizin için seçtiklerimiz · Torbalı",
+  "src": "eklenti",
+  "kisi": {
+   "name": "Test D.",
+   "role": "Profesyonel Gayrimenkul Danışmanı",
+   "phone": "0539 231 40 47"
+  },
+  "expired": true,
+  "expiredAt": "2026-12-10T20:31:58.851Z"
+ }
+}
