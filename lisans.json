@@ -1,0 +1,41 @@
+{
+ "surum": "0.12.1",
+ "kullanicilar": {
+  "351a2dfee197967705571b87": {
+   "ad": "Test D.",
+   "bitis": "2027-01-07",
+   "aktif": true,
+   "eklendi": "2026-12-07"
+  },
+  "750d8a6ee24d4a5def01273d": {
+   "ad": "Elena Ersoy",
+   "bitis": "2027-01-15",
+   "aktif": true,
+   "eklendi": "2026-12-15"
+  },
+  "77c43925b050a874b1b167b0": {
+   "ad": "Pınar Koral",
+   "bitis": "2027-01-16",
+   "aktif": true,
+   "eklendi": "2026-12-16"
+  },
+  "e2a0295285ae9b722b937484": {
+   "ad": "N.Gülhan Kurtcebe",
+   "bitis": "2027-01-16",
+   "aktif": true,
+   "eklendi": "2026-12-16"
+  },
+  "1dfe9ffea3d84cc8f3786c96": {
+   "ad": "Esin Güneş",
+   "bitis": "2027-01-18",
+   "aktif": true,
+   "eklendi": "2026-12-18"
+  },
+  "cf6aa9e5cb16569b91af98bb": {
+   "ad": "Fatma Güneş",
+   "bitis": "2027-01-18",
+   "aktif": true,
+   "eklendi": "2026-12-18"
+  }
+ }
+}
